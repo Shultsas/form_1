@@ -1,0 +1,55 @@
+body{
+    background: radial-gradient(circle at 50% 35%, #f4f1ea 0%, #dcd6c8 100%);
+
+}
+.base{
+    width: 240px;
+    height: 180px;
+    background-color: #e8c39e;
+    position: relative;
+    top: 140px;
+    left: 150px;
+    border: 2px solid #6e6e6d;
+
+    .window{
+        width: 50px;
+        height: 50px;
+        background-color:rgb(148, 182, 196);
+        border-radius: 50%;
+        position: absolute;
+        top: 70px;
+        left: 50px;
+        border: 4px solid rgb(255, 255, 255);
+    }
+    
+    .door{
+        width: 60px;
+        height: 120px;
+        background: linear-gradient(135deg, #375547 0%, #263b31 100%);
+        position: absolute;
+        top: 61px;
+        left: 150px;
+    }
+    .roof { 
+        width: 0;
+        height: 0;
+        /*position: absolute; */
+        border-left: 150px solid transparent;
+        border-right: 150px solid transparent;
+        border-bottom: 90px solid #8b5e3c;
+        margin-left: -30px;
+        transform: translateY(-80px); 
+
+    }
+
+}
+    .chimney {
+    position: absolute;
+    left: 200px; 
+    top: 65px; 
+    width: 28px;
+    height: 55px;
+    background: linear-gradient(to right, #7a3b2e, #5c2b21);
+    border-radius: 2px 2px 0 0;
+    z-index: -1; 
+    }
